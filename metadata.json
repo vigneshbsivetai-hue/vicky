@@ -1,0 +1,6 @@
+{
+  "name": "Recall — Spaced Repetition Study",
+  "description": "A focused spaced-repetition flashcard studio with SM-2 scheduling, smooth 3D card flips, keyboard shortcuts, deck import, and topic mastery analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
